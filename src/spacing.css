@@ -1,0 +1,22 @@
+/* Compact section rhythm */
+h1,h2,h3,h4,h5,h6{font-family:'Bangers',Impact,sans-serif!important;letter-spacing:.08em}
+.section-title{display:block;max-width:100%;padding:.08em .1em;font-size:clamp(1.9rem,3.8vw,3.2rem)!important;letter-spacing:.12em!important;word-spacing:.12em;line-height:1.08}.section-title em{display:inline-block;padding-left:.12em;letter-spacing:.12em!important}.exp__role,.edu__degree,.cert__name,.project-card__title,.resume-preview h3{letter-spacing:.06em}
+.section-title,.resume-section h2{color:var(--accent)!important;font-style:italic;letter-spacing:.08em;text-shadow:5px 5px 0 var(--blue)}
+.section{padding:3rem 2rem}
+.hero{min-height:auto;padding-bottom:3rem}
+.hero__stats{margin-top:1.25rem}
+.about__grid{gap:3.5rem}
+.about__text{margin:1rem 0 1.4rem}
+.about__highlights{gap:.65rem;margin-bottom:.65rem}
+.exp__timeline{margin-top:1.5rem}
+.exp__card{margin-bottom:.8rem;padding:1.25rem}
+.exp__card-top{margin-bottom:.8rem}
+.exp__bullets{gap:.4rem}
+.edu__grid{gap:3rem}
+.edu__list,.cert__list{gap:.65rem;margin-top:1.2rem}
+.resume-section{padding:3.25rem 1.5rem 3rem}
+.footer{padding-top:3.25rem}
+h2,.section-title{font-family:'Bangers',Impact,sans-serif!important;font-weight:400;font-size:2.6rem!important;letter-spacing:.04em!important;color:#e01b2f!important;text-shadow:3px 3px 0 #1b3fa8!important;margin:0 0 24px!important;line-height:1.08}
+.section-title em{color:#e01b2f!important;text-shadow:3px 3px 0 #1b3fa8!important;font-style:italic}
+@media(max-width:900px){.hero{min-height:auto;padding-bottom:2.5rem}}
+@media(max-width:768px){.section{padding:2.5rem 1.25rem}.about__grid,.edu__grid{gap:1.5rem}}

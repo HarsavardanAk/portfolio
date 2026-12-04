@@ -9,6 +9,7 @@ const links = [
   { label: "Skills",      href: "#skills" },
   { label: "Education",   href: "#education" },
   { label: "Contact",     href: "#contact" },
+  { label: "Resume",      href: "#resume" },
 ];
 
 export default function Navbar() {
@@ -34,7 +35,7 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? "navbar--scrolled" : ""}`}>
       <div className="navbar__inner">
         <a href="#hero" className="navbar__brand">
-          <span className="navbar__brand-initials">HV</span>
+          {/* <span className="navbar__brand-initials">HV</span> */}
           <span className="navbar__brand-name">Harsa Vardan</span>
         </a>
 

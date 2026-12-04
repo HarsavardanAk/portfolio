@@ -2,6 +2,8 @@
 import { useState } from "react";
 import resume from "../data/resume";
 import "./Projects.css";
+import "./ProjectsNotice.css";
+import "./ProjectsNoticeColor.css";
 
 const categories = ["All", "Enterprise", "Full-Stack", "Web"];
 
@@ -17,7 +19,7 @@ export default function Projects() {
     <section id="projects" className="projects section">
       <div className="section__inner">
         <p className="section-label">Work</p>
-        <h2 className="section-title">Featured Projects</h2>
+        <h2 className="section-title">Missions (Projects)</h2>
 
         <div className="projects__filters">
           {categories.map(c => (

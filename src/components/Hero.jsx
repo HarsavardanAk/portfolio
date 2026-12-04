@@ -76,6 +76,14 @@ export default function Hero() {
     { value: "3",   label: "Enterprise Clients" },
   ];
 
+  const skills = [
+    // { icon: "↗", value: "Google Play & App Store", label: "App Publishing" },
+    // { icon: "📱", value: "Mobile & Desktop Apps", label: "Flutter Development" },
+    // { icon: "⚙", value: "GetX · BLoC · Provider", label: "State Management" },
+    // { icon: "🔗", value: "REST APIs · NetSuite", label: "API & ERP" },
+    
+  ];
+
   return (
     <section id="hero" className="hero">
       <canvas ref={canvasRef} className="hero__canvas" />
@@ -89,9 +97,13 @@ export default function Hero() {
             Available for new opportunities
           </div>
 
+          <div className="hero__comic-banner animate-fadeUp" style={{ animationDelay: "0.15s" }}>
+            YOUR FRIENDLY NEIGHBORHOOD DEVELOPER
+          </div>
+
           <h1 className="hero__name animate-fadeUp" style={{ animationDelay: "0.2s" }}>
-            <span className="hero__name-first">Harsa Vardan</span>
-            <span className="hero__name-last"> A K</span>
+            <span className="hero__name-first">HI, I'M</span>
+            <span className="hero__name-last">HARSA</span>
           </h1>
 
           <h2 className="hero__title animate-fadeUp" style={{ animationDelay: "0.3s" }}>
@@ -119,14 +131,20 @@ export default function Hero() {
 
           <div className="hero__deployments animate-fadeUp" style={{ animationDelay: "0.7s" }}>
             <span>Published apps</span>
-            <strong>Google Play: TSSF HRMS</strong>
+            <strong>Google Play: TSSF HRMS</strong> 
             <strong>App Store: Palmetto</strong>
             <strong>App Store: AAM Sales App  , Mobile &amp; Desktop App</strong>
           </div>
         </div>
 
         <div className="hero__right animate-fadeUp" style={{ animationDelay: "0.3s" }}>
-          <div className="hero__card">
+          <div className="hero__skills-panel">
+            <div className="hero__skills-grid">
+              {skills.map((skill) => <div className="hero__skill-card" key={skill.label}><span className="hero__skill-icon">{skill.icon}</span><span><strong>{skill.value}</strong><small>{skill.label}</small></span></div>)}
+            </div>
+            {/* <div className="hero__languages"><span>Languages</span><div>{resume.languages.map((language) => <b key={language}>{language}</b>)}</div></div> */}
+          </div>
+          <div className="hero__card hero__old-profile-card">
             <div className="hero__avatar">
               <div className="hero__avatar-ring" />
              <div className="hero__avatar-inner">

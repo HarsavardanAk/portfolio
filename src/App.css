@@ -1,1 +1,1 @@
-.app{min-height:100vh;background:var(--canvas)}main{position:relative;overflow:hidden}main::before{content:'';position:absolute;top:3rem;right:-16rem;width:36rem;height:36rem;border-radius:50%;background:var(--lavender);filter:blur(3px);opacity:.55;pointer-events:none}
+.app{min-height:100vh;background:transparent}main{position:relative;overflow:hidden}main::before{content:'';position:absolute;top:3rem;right:-16rem;width:36rem;height:36rem;border-radius:50%;background:var(--lavender);filter:blur(3px);opacity:.42;pointer-events:none}

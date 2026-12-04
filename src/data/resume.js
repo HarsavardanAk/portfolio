@@ -206,7 +206,7 @@ const resume = {
     category: "Databases",
     icon: "🗄️",
     items: [
-      "SQLite",
+      "PostgreSQL",
       "MySQL",
       "MongoDB",
       "Cloud Firestore"
@@ -273,7 +273,7 @@ const resume = {
     },
   ],
 
-  languages: ["Tamil (Native)", "English (Professional)", "Hindi (Certified)", "Sourashtra"],
+  languages: [ ],
 };
 
 export default resume;
