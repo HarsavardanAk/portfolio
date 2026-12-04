@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import resume from "../data/resume";
 import "./Hero.css";
 import "./Deployments.css";
+import "./HeroOverrides.css";
 import profileImage from "../assets/profile.jpg";
 
 export default function Hero() {
@@ -70,7 +71,7 @@ export default function Hero() {
   }, []);
 
   const stats = [
-    { value: "1+",  label: "Years Experience" },
+    { value: "1.5+",  label: "Years Experience" },
     { value: "4+",  label: "Projects Shipped" },
     { value: "10+", label: "Tools & Technologies" },
     { value: "3",   label: "Enterprise Clients" },

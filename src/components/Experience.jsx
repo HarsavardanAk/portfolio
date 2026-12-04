@@ -1,6 +1,8 @@
 // src/components/Experience.jsx
 import resume from "../data/resume";
 import "./Experience.css";
+import "./ExperienceOverrides.css";
+import "./ExperiencePath.css";
 
 export default function Experience() {
   return (
@@ -42,6 +44,9 @@ export default function Experience() {
               </div>
             </div>
           ))}
+          <svg className="exp__path" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 490 245 C 680 300, 860 500, 755 650" />
+          </svg>
         </div>
       </div>
     </section>
