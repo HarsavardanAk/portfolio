@@ -15,7 +15,7 @@ const resume = {
       role: "Mobile Application Developer",
       company: "Bonbloc",
       period: "2025 – Present",
-      location: "India",
+      location: "Chennai",
       type: "Full-time",
       bullets: [
         "Design and deliver cross-platform mobile and web applications serving enterprise clients with complex ERP integration requirements.",
@@ -25,6 +25,8 @@ const resume = {
         "Maintain 99.5% platform uptime SLAs through performance optimization and robust error-handling strategies.",
         "Deployed TSSF HRMS to Google Play and Palmetto to the Apple App Store, guiding production releases through store submission requirements.",
         "Produce comprehensive technical documentation and deliver client training programs post-deployment.",
+        "Implemented secure biometric authentication (Fingerprint, Face ID, and device PIN) in Flutter using local_auth and Flutter Secure Storage, with persistent login and server-side session token validation across Android and iOS.",
+        "Developed a cross-platform receipt printing module in Flutter supporting Windows browser printing, Android and iOS thermal printers (ESC/POS over TCP/IP, port 9100), and A4 printers (Mopria, AirPrint), with a configurable printer settings screen, network diagnostics, error handling, and retry logic to prevent duplicate transactions."
       ],
     },
     {
@@ -32,7 +34,7 @@ const resume = {
       role: "Web Development Intern",
       company: "Thanvi Technologies",
       period: "April 2023",
-      location: "India",
+      location: "Madurai",
       type: "Internship",
       bullets: [
         "Built responsive web pages for the Cloud Kitchen food-ordering platform using HTML, CSS, JavaScript, and Bootstrap.",

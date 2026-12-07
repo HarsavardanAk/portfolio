@@ -1,6 +1,7 @@
 // src/components/Education.jsx
 import resume from "../data/resume";
 import "./Education.css";
+import "./EducationOverrides.css";
 
 export default function Education() {
   return (
