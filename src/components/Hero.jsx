@@ -127,7 +127,7 @@ export default function Hero() {
           <div className="hero__meta animate-fadeUp" style={{ animationDelay: "0.6s" }}>
             <span className="hero__meta-item">📍 {resume.location}</span>
             <span className="hero__meta-sep">·</span>
-            <span className="hero__meta-item">🏢 Bonbloc</span>
+            <span className="hero__meta-item">🏢 Absol</span>
           </div>
 
           <div className="hero__deployments animate-fadeUp" style={{ animationDelay: "0.7s" }}>
@@ -139,6 +139,11 @@ export default function Hero() {
         </div>
 
         <div className="hero__right animate-fadeUp" style={{ animationDelay: "0.3s" }}>
+          <img
+            src={`${process.env.PUBLIC_URL}/Spiderman_hi.png`}
+            alt="Spider-Man swinging"
+            className="hero__spiderman"
+          />
           <div className="hero__skills-panel">
             <div className="hero__skills-grid">
               {skills.map((skill) => <div className="hero__skill-card" key={skill.label}><span className="hero__skill-icon">{skill.icon}</span><span><strong>{skill.value}</strong><small>{skill.label}</small></span></div>)}

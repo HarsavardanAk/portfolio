@@ -27,7 +27,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <div className="cursor-glow" aria-hidden="true" />
+      <img className="custom-cursor" src="/spider_cursor.jpeg" alt="" aria-hidden="true" />
       <Navbar />
       <main>
         <Hero />

@@ -1,1 +1,15 @@
-.skills .skill-group__name{font-size:.9rem!important;letter-spacing:.07em;line-height:1.15}
+.skills .skill-group__name {
+    font-size: .9rem !important;
+    letter-spacing: .07em;
+    line-height: 1.15
+}
+
+.skills .skill-group {
+    height: 225px;
+    min-height: 225px
+}
+
+.skills .skill-group__inner {
+    height: 225px;
+    min-height: 225px
+}

@@ -1,17 +1,27 @@
 // src/components/Contact.jsx
 import resume from "../data/resume";
 import "./Contact.css";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import emailjs from "@emailjs/browser";
-import { useEffect } from "react";
 
 export default function Contact() {
   const form = useRef();
-
+  const [formMessage, setFormMessage] = useState(null);
 
 useEffect(() => {
   emailjs.init("0vfRq1RVOMhKO_NhK");
 }, []);
+
+useEffect(() => {
+  if (!formMessage) return undefined;
+
+  const dismissTimer = setTimeout(() => {
+    setFormMessage(null);
+  }, 5000);
+
+  return () => clearTimeout(dismissTimer);
+}, [formMessage]);
+
 const sendEmail = (e) => {
   e.preventDefault();
 
@@ -22,12 +32,18 @@ const sendEmail = (e) => {
       form.current
     )
     .then(() => {
-      alert("Message sent successfully!");
+      setFormMessage({
+        type: "success",
+        text: "Message sent successfully!",
+      });
       form.current.reset();
     })
     .catch((error) => {
       console.log(error);
-      alert(error.text);
+      setFormMessage({
+        type: "error",
+        text: error.text || "Something went wrong. Please try again.",
+      });
     });
 };
   const items = [
@@ -108,6 +124,26 @@ const sendEmail = (e) => {
     onSubmit={sendEmail}
     className="contact__form"
 >
+
+{formMessage && (
+  <div
+    className={`contact__alert contact__alert--${formMessage.type}`}
+    role="alert"
+  >
+    <span className="contact__alert-icon" aria-hidden="true">
+      {formMessage.type === "success" ? "✓" : "!"}
+    </span>
+    <span className="contact__alert-text">{formMessage.text}</span>
+    <button
+      type="button"
+      className="contact__alert-close"
+      aria-label="Dismiss message"
+      onClick={() => setFormMessage(null)}
+    >
+      ×
+    </button>
+  </div>
+)}
 
 <div className="form__group">
 <input
