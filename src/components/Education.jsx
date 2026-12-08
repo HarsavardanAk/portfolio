@@ -34,7 +34,7 @@ export default function Education() {
           </div>
 
           {/* Certifications */}
-          <div>
+          <div style={{ display: "none" }}>
             <p className="section-label">Achievements</p>
             <h2 className="section-title" style={{ fontSize: "clamp(1.6rem, 3vw, 2.2rem)" }}>Certifications</h2>
 
