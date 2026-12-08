@@ -8,7 +8,7 @@ const resume = {
   linkedin: "linkedin.com/in/harsavardan02",
   linkedinUrl: "https://linkedin.com/in/harsavardan02",
   summary:
-"Mobile Application Developer at Absol with experience building scalable mobile and web applications integrated with NetSuite ERP. Skilled in Java, Python, REST APIs, and modern front-end frameworks, delivering secure, high-performance solutions including AI platforms, POS, and HRMS systems.Proven track record of achieving 99.5% uptime while implementing strong security standards (AES-256, SSL/TLS). Focused on translating business needs into efficient, user-centric solutions.",
+"Mobile Application Developer at Absol with experience building scalable mobile and web applications integrated with NetSuite ERP. Skilled in Java, REST APIs, and modern front-end frameworks, delivering secure, high-performance solutions including AI platforms, POS, and HRMS systems.Proven track record of achieving 99.5% uptime while implementing strong security standards (AES-256, SSL/TLS). Focused on translating business needs into efficient, user-centric solutions.",
   experience: [
     {
       id: 1,
@@ -51,6 +51,7 @@ const resume = {
       period: "2025",
       company: "Absol",
       category: "Enterprise",
+      categories: ["Enterprise", "Mobile App"],
       tags: ["NetSuite ERP", "REST APIs", "AES-256", "Mobile", "Web"],
       color: "#1565C0",
       description:
@@ -70,6 +71,7 @@ const resume = {
       period: "2025",
       company: "Absol",
       category: "Enterprise",
+      categories: ["Enterprise", "Mobile App"],
       tags: ["NetSuite ERP", "POS", "HRMS", "Sales Reports", "Thermal Printing", "Wi-Fi Printing", "Desktop", "Mobile", "REST APIs"],
       color: "#0D47A1",
       description:
@@ -95,8 +97,6 @@ const resume = {
         "A centralized Procurement Automation Platform integrated with NetSuite to digitize and streamline the end-to-end procurement lifecycle — from Purchase Requisition to Vendor Bill.",
       bullets: [
         "Requisition Management: Users raise Purchase Requisitions via a custom web app; items, quantities, dates, project/class/location and attachments captured and pushed to NetSuite for approval workflows.",
-        "Inventory & Sourcing: Post-approval, NetSuite evaluates stock availability — existing stock triggers material issue or transfer order; shortfall routes to RFQ or Direct PO.",
-        "RFQ & Vendor Management: RFQs generated from approved requisitions, distributed to multiple vendors via email or vendor portal; quotations collected, compared, and split-awarded at line level.",
         "PO & Fulfillment: Purchase Orders created and managed in NetSuite with full lifecycle support — approvals, amendments, partial receipts, closures, and GRN reflected in the application.",
         "Invoice & Bill Processing: Vendor invoices uploaded via app or email; 2-way/3-way matching (PO, GRN, Invoice); approved invoices auto-converted to Vendor Bills in NetSuite.",
         "End-to-end audit trail: Requisition → Inventory/RFQ → PO → GRN → Bill, with operational and compliance reporting dashboards.",
@@ -125,14 +125,59 @@ const resume = {
       subtitle: "Food Ordering Platform",
       period: "April 2023",
       company: "Thanvi Technologies",
-      category: "Web",
-      tags: ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      category: "Full-Stack",
+      categories: ["Full-Stack", "Mobile App"],
+      tags: ["Flutter", "Dart", "Provider", "HTML5", "CSS3", "JavaScript", "Bootstrap", "MySQL", "CRUD"],
       color: "#1565C0",
       description:
-        "Responsive food ordering website for a cloud kitchen enabling menu browsing and multi-kitchen order placement.",
+        "A full-stack home kitchen food delivery platform with a Flutter mobile app and responsive web interface, backed by MySQL for menu, user, and order management.",
       bullets: [
-        "Mobile-responsive design with fast load times and smooth UX.",
-        "Backend integration for user data and order management.",
+        "Built a Flutter-based mobile app with authentication, kitchen browsing, menu management, shopping cart, order placement, and Provider state management.",
+        "Built responsive menu browsing and ordering flows with HTML, CSS, JavaScript, and Bootstrap.",
+        "Integrated MySQL for structured storage of users, menus, kitchens, and customer orders.",
+        "Implemented backend workflows for authentication, menu management, multi-kitchen order placement, and order tracking.",
+        "Applied CRUD operations and data validation to maintain reliable customer and order records.",
+      ],
+    },
+    {
+      id: 7,
+      title: "Stationery Shop Manager",
+      subtitle: "Desktop Inventory Management",
+      period: "2025",
+      company: "Academic Project",
+      category: "Full-Stack",
+      tags: ["Python", "Tkinter", "ttk", "CSV Storage", "CRUD", "Data Validation"],
+      color: "#C62828",
+      description:
+        "A custom Tkinter desktop app that lets a small stationery shop manage stock, pricing, discounts, and low-stock alerts from one screen.",
+      bullets: [
+        "Dashboard cards for total items, units in stock, discounted stock value, and low- or out-of-stock counts.",
+        "Full CRUD workflow with duplicate-ID prevention and confirmation before deleting items.",
+        "Automatic discount pricing with a live final-price preview and validation against invalid quantities or prices.",
+        "Live search by item name or ID, sortable columns, striped rows, and visual low-stock and out-of-stock states.",
+        "CSV export, keyboard shortcuts (Ctrl+N, Ctrl+S, Ctrl+F, and Delete), and automatic migration from the original text-file format.",
+        "Replaced fragile text-file storage with structured CSV persistence and fixed deletion to match the exact item ID.",
+      ],
+    },
+    {
+      id: 8,
+      title: "CryptoPulse",
+      subtitle: "Mobile Crypto Market Tracker",
+      period: "2025",
+      company: "Personal Project",
+      category: "Mobile-App",
+      categories: ["Mobile App"],
+      tags: ["Python", "CoinGecko API", "Mobile", "REST API", "Dark UI", "Data Visualization"],
+      color: "#1565C0",
+      description:
+        "A mobile app for tracking live cryptocurrency prices, powered by a Python backend that fetches and serves clean market data from CoinGecko.",
+      bullets: [
+        "Live Markets feed with asset logos, names, tickers, current prices, and color-coded 24-hour changes.",
+        "Mini sparkline trend charts for quick visual comparison of asset performance.",
+        "Sort controls for Market Cap, Price, and 24-hour Change, plus search by asset name or ticker.",
+        "Device-saved Watchlist for starring assets, with a saved-asset count and dedicated Watchlist tab.",
+        "Bottom navigation across Home, Markets, Watchlist, and Search in a high-contrast dark theme.",
+        "Python backend cleans and normalizes CoinGecko data so the mobile app receives consistent API responses.",
       ],
     },
   ],

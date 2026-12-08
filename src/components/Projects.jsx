@@ -5,7 +5,7 @@ import "./Projects.css";
 import "./ProjectsNotice.css";
 import "./ProjectsNoticeColor.css";
 
-const categories = ["All", "Enterprise", "Full-Stack", "Web"];
+const categories = ["All", "Enterprise", "Full-Stack", "Mobile App"];
 
 export default function Projects() {
   const [active, setActive] = useState("All");
@@ -13,7 +13,7 @@ export default function Projects() {
 
   const filtered = active === "All"
     ? resume.projects
-    : resume.projects.filter(p => p.category === active);
+    : resume.projects.filter(p => p.categories?.includes(active) || p.category === active);
 
   return (
     <section id="projects" className="projects section">
