@@ -11,10 +11,19 @@ export default function Education() {
 
           {/* Education */}
           <div>
-            <p className="section-label">Academic</p>
-            <h2 className="section-title" style={{ fontSize: "clamp(1.6rem, 3vw, 2.2rem)" }}>Education</h2>
+            <p className="section-label">Career + Academic</p>
+            <h2 className="section-title">The Journey</h2>
 
             <div className="edu__list">
+              <div className="edu__card edu__card--career">
+                <div className="edu__card-accent" />
+                <div className="edu__card-body">
+                  <div className="edu__period">2025 – Present</div>
+                  <h3 className="edu__degree">Associate Software Engineer</h3>
+                  <p className="edu__institution">Absol</p>
+                  <p className="edu__location">Chennai </p>
+                </div>
+              </div>
               {resume.education.map((e, i) => (
                 <div key={i} className="edu__card">
                   <div className="edu__card-accent" />

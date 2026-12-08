@@ -1,18 +1,18 @@
 // src/data/resume.js
 const resume = {
   name: "Harsa Vardan A K",
-  title: "Mobile Application Developer",
+  title: " Application Developer",
   location: "Madurai, Tamil Nadu, India",
   email: "harsavardanharsa@gmail.com",
   phone: "+91 7373630040",
   linkedin: "linkedin.com/in/harsavardan02",
   linkedinUrl: "https://linkedin.com/in/harsavardan02",
   summary:
-"Mobile Application Developer at Absol with experience building scalable mobile and web applications integrated with NetSuite ERP. Skilled in Java, REST APIs, and modern front-end frameworks, delivering secure, high-performance solutions including AI platforms, POS, and HRMS systems.Proven track record of achieving 99.5% uptime while implementing strong security standards (AES-256, SSL/TLS). Focused on translating business needs into efficient, user-centric solutions.",
+" Application Developer at Absol with experience building scalable mobile and web applications integrated with NetSuite ERP. Skilled in Java, REST APIs, and modern front-end frameworks, delivering secure, high-performance solutions including AI platforms, POS, and HRMS systems.Proven track record of achieving 99.5% uptime while implementing strong security standards (AES-256, SSL/TLS). Focused on translating business needs into efficient, user-centric solutions.",
   experience: [
     {
       id: 1,
-      role: "Mobile Application Developer",
+      role: " Application Developer",
       company: "Absol",
       period: "2025 – Present",
       location: "Chennai",

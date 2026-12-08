@@ -22,9 +22,9 @@ export default function About() {
         <div className="about__grid">
           <div className="about__left">
             <p className="section-label">Spider Profile</p>
-            <h2 className="section-title">Your Friendly Neighborhood<br /><em>Flutter Developer</em></h2>
+            <h2 className="section-title">Your Friendly Neighborhood<br /><em>Application  Developer</em></h2>
             <p className="about__text">
-              By day, I’m a Mobile Application Developer at Absol. Behind the mask,
+              By day, I’m a  Application Developer at Absol. Behind the mask,
               I build scalable mobile and web applications integrated with NetSuite ERP,
               turning complex business missions into secure, high-performance digital
               experiences.

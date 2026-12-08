@@ -21,7 +21,7 @@ export default function Footer() {
               </h3>
 
               <p className="footer__role">
-                Your Friendly Neighborhood Flutter Developer
+                Your Friendly Neighborhood Application Developer
               </p>
             </div>
           </div>
