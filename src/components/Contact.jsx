@@ -34,7 +34,7 @@ const sendEmail = (e) => {
     .then(() => {
       setFormMessage({
         type: "success",
-        text: "Message sent successfully!",
+        text: "Web delivered! I'll get back to you soon.",
       });
       form.current.reset();
     })
@@ -42,7 +42,7 @@ const sendEmail = (e) => {
       console.log(error);
       setFormMessage({
         type: "error",
-        text: error.text || "Something went wrong. Please try again.",
+        text: "The web snapped. Please try again.",
       });
     });
 };
@@ -90,30 +90,28 @@ const sendEmail = (e) => {
       <div className="section__inner">
         <div className="contact__grid">
         <div className="contact__left">
-  <p className="section-label">Get In Touch</p>
+  <p className="section-label">SPIDER-SIGNAL</p>
 
   <h2 className="section-title">
-    Let's Build <br />
-    <em>Something Great</em>
+    Your Friendly Neighborhood <br />
+    
   </h2>
 
   <p className="contact__text">
-    Thank you for visiting my portfolio. I'm a Flutter Developer passionate
-    about building high-performance mobile and desktop applications with
-    clean architecture, intuitive user experiences, and seamless API
-    integrations.
+    Welcome to my web. I build high-performance mobile and desktop apps with
+    clean architecture, intuitive experiences, and seamless API integrations,
+    and I keep every project tightly woven.
   </p>
 
   <p className="contact__text">
-    Whether you're looking for a Flutter Developer, need assistance with an
-    existing project, or would like to discuss a new opportunity, I'd be
-    happy to connect. Feel free to use the contact form, and I'll respond as
-    soon as possible.
+    Got a bug that needs squashing, a project that needs a hero, or an
+    opportunity to discuss? Fill in the form and my spider-sense will let me
+    know. I'll reply as soon as possible.
   </p>
 
   <div className="contact__availability">
     <span className="contact__status"></span>
-    <span>Available for Full-Time Opportunities & Freelance Projects</span>
+    <span>Spider-sense online for new opportunities & freelance projects</span>
   </div>
 </div>
 
@@ -149,7 +147,7 @@ const sendEmail = (e) => {
 <input
 type="text"
 name="user_name"
-placeholder="Your Name"
+placeholder="Your name (secret identity)"
 required
 />
 </div>
@@ -176,7 +174,7 @@ required
 <textarea
 name="message"
 rows="6"
-placeholder="Write your message..."
+placeholder="What's the mission?"
 required
 />
 </div>
@@ -185,7 +183,7 @@ required
 type="submit"
 className="btn btn--primary contact__cta"
 >
-Send Message →
+SHOOT A WEB →
 </button>
 
 </form>

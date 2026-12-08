@@ -95,7 +95,7 @@ export default function Hero() {
         <div className="hero__content">
           <div className="hero__eyebrow animate-fadeUp" style={{ animationDelay: "0.1s" }}>
             <span className="hero__status-dot" />
-            Available for new opportunities
+            Available for new Missions
           </div>
 
           <div className="hero__comic-banner animate-fadeUp" style={{ animationDelay: "0.15s" }}>
