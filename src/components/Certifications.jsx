@@ -28,6 +28,13 @@ export default function Certifications() {
         <div className="certifications__grid">
           {certifications.map((certificate, index) => (
             <article className="certification-card" key={certificate.file}>
+              <iframe
+                className="certification-card__document"
+                src={`${encodeURI(certificate.file)}#toolbar=0&navpanes=0&view=FitH`}
+                title=""
+                aria-hidden="true"
+              />
+              <div className="certification-card__veil" aria-hidden="true" />
               <div className="certification-card__number">{String(index + 1).padStart(2, "0")}</div>
               <div className="certification-card__icon">✦</div>
               <div className="certification-card__body">

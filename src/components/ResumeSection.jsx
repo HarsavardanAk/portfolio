@@ -12,9 +12,9 @@ export default function ResumeSection() {
       <div className="resume-section__web" aria-hidden="true" />
 
       <div className="resume-section__intro">
-        {/* <span className="resume-section__eyebrow">02 // CLASSIFIED DOSSIER</span> */}
-        <h2>Want the <em>full resume?</em></h2>
-        <p>Open the complete engineering dossier or download a copy for later.</p>
+        <span className="resume-section__eyebrow">SPIDER DOSSIER · PROFESSIONAL PROFILE</span>
+        <h2>Access the <em>Spider Dossier</em></h2>
+        <p>Explore the complete mission file, review my technical strengths, or download a copy for your records.</p>
         <div className="resume-section__actions">
           <button type="button" className="resume-section__button" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? "Close preview" : "View resume"}
