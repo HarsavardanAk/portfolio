@@ -5,6 +5,7 @@ import "./Footer.css";
 export default function Footer() {
   return (
     <footer className="footer">
+      <div className="footer__web" aria-hidden="true" />
       <div className="footer__inner">
 
         {/* Left */}
@@ -20,15 +21,14 @@ export default function Footer() {
               </h3>
 
               <p className="footer__role">
-                Flutter Developer
+                Your Friendly Neighborhood Flutter Developer
               </p>
             </div>
           </div>
 
           <p className="footer__description">
-            Passionate about developing scalable Flutter applications,
-            seamless REST API integrations, and intuitive user experiences
-            for mobile and desktop platforms.
+            Building high-performance mobile and desktop apps with clean
+            architecture, seamless API integrations, and a little spider-sense.
           </p>
 
         </div>
@@ -37,7 +37,7 @@ export default function Footer() {
 
         <div className="footer__center">
 
-          <h4>Quick Links</h4>
+          <h4>Web Routes</h4>
 
           <div className="footer__links">
             {[
@@ -60,7 +60,7 @@ export default function Footer() {
 
         <div className="footer__right">
 
-          <h4>Connect</h4>
+          <h4>Send a Signal</h4>
 
           <div className="footer__socials">
 
@@ -94,7 +94,7 @@ export default function Footer() {
           </div>
 
           <a href="#hero" className="footer__top">
-            ↑ Back to Top
+            ↑ Swing Back to Top
           </a>
 
         </div>
@@ -104,7 +104,7 @@ export default function Footer() {
       <div className="footer__bottom">
 
         <span>
-          © {new Date().getFullYear()} Harsa Vardan A K. All Rights Reserved.
+          © {new Date().getFullYear()} Harsa Vardan A K. Built with code, caffeine & spider-sense.
         </span>
 
         
