@@ -120,8 +120,8 @@ export default function Hero() {
           </p>
 
           <div className="hero__actions animate-fadeUp" style={{ animationDelay: "0.5s" }}>
-            <a href="#projects" className="btn btn--primary">View My Work</a>
-            <a href="#contact" className="btn btn--ghost">Get In Touch</a>
+            <a href="#projects" className="btn btn--primary">Swing to My Missions</a>
+            <a href="#contact" className="btn btn--ghost">Send a Signal</a>
           </div>
 
           <div className="hero__meta animate-fadeUp" style={{ animationDelay: "0.6s" }}>

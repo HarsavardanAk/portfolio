@@ -21,9 +21,20 @@ export default function About() {
       <div className="section__inner">
         <div className="about__grid">
           <div className="about__left">
-            <p className="section-label">About Me</p>
-            <h2 className="section-title">Crafting Enterprise<br /><em>Solutions that Scale</em></h2>
-            <p className="about__text">{resume.summary}</p>
+            <p className="section-label">Spider Profile</p>
+            <h2 className="section-title">Your Friendly Neighborhood<br /><em>Flutter Developer</em></h2>
+            <p className="about__text">
+              By day, I’m a Mobile Application Developer at Absol. Behind the mask,
+              I build scalable mobile and web applications integrated with NetSuite ERP,
+              turning complex business missions into secure, high-performance digital
+              experiences.
+              <br /><br />
+              From AI-powered platforms and POS systems to HRMS solutions, I weave
+              clean architecture, intuitive interfaces, and reliable API integrations
+              into every project. With 99.5% platform uptime and strong AES-256 and
+              SSL/TLS security standards, every solution is built to protect the city
+              and scale with the mission.
+            </p>
             <div className="about__links">
               <a href={resume.linkedinUrl} target="_blank" rel="noreferrer" className="about__link">LinkedIn</a>
               <a href={`mailto:${resume.email}`} className="about__link">{resume.email}</a>
