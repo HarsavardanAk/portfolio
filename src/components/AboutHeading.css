@@ -1,5 +1,16 @@
 .about__mask-copy{white-space:nowrap}
-.about__mask-copy h3{font-size:clamp(1.55rem,2.4vw,2.15rem)}
+.about__mask-copy h3{
+  color:#ed1b2f;
+  font-family:'Bangers',Impact,sans-serif;
+  font-size:clamp(1.55rem,2.4vw,2.15rem);
+  font-style:italic;
+  font-weight:400;
+  letter-spacing:.04em;
+  line-height:1;
+  text-shadow:none;
+  text-transform:uppercase;
+  transform:skewX(-7deg);
+}
 .about__mask:before,.about__mask:after{display:none}
 .about__mask .about__spiderman-mask{z-index:2}
 @media(max-width:600px){.about__mask-copy{white-space:normal}.about__mask-copy h3{white-space:nowrap;font-size:1.45rem}}
